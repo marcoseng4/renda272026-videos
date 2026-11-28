@@ -4,7 +4,7 @@
  *
  * Primeira vez:  prepararPlanilha()  -> cria a planilha, as abas e importa a agenda do GitHub.
  * Depois:        testarConexao() -> testarAgenda() -> testarFluxoCompleto()   (nada é enviado em modo TESTE)
- * Para valer:    instalarGatilhos() e ativarModoReal().   Parar: ativarModoTeste() / removerGatilhos().
+ * Para valer:    instalarGatilhos() e zLigarModoReal().   Parar: ativarModoTeste() / removerGatilhos().
  *
  * Abas da planilha:
  *   Agenda     uma linha por vídeo: id, video, publicar_em, legenda, palavras_chave, respostas_publicas, dm_passos, status...
@@ -43,7 +43,7 @@ function validarConfig_(c) {
   if (falta.length) throw new Error('Faltam as propriedades do script ACCESS_TOKEN e/ou IG_USER_ID: ' + falta.join(', '));
 }
 
-function ativarModoReal() { PROP.setProperty('MODO', 'REAL'); log_('INFO', 'MODO REAL ativado: publicações e respostas serão enviadas.'); }
+function zLigarModoReal() { PROP.setProperty('MODO', 'REAL'); log_('INFO', 'MODO REAL ativado: publicações e respostas serão enviadas.'); }
 function ativarModoTeste() { PROP.setProperty('MODO', 'TESTE'); log_('INFO', 'MODO TESTE ativado: nada será enviado.'); }
 
 // ---------------------------------------------------------------- planilha

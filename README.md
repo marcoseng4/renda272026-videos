@@ -30,7 +30,7 @@ python3 ferramentas/gerar_agenda.py --inicio 2026-11-30 --hora 12:00          # 
    As URLs do GitHub Pages já são o padrão no código.
 3. Rode **`prepararPlanilha`** (autorize o Google quando pedir). Ela cria a planilha "Automação renda272026" e importa a agenda.
 4. Rode, nesta ordem, e leia a aba **Log**: `testarConexao` → `testarAgenda` → `testarFluxoCompleto` (nada é enviado em modo TESTE).
-5. Para valer: `instalarGatilhos` e depois `ativarModoReal`. Para parar: `ativarModoTeste` / `removerGatilhos`.
+5. Para valer: `instalarGatilhos` e depois `zLigarModoReal`. Para parar: `ativarModoTeste` / `removerGatilhos`.
 
 ### Tudo na planilha
 - **Agenda:** uma linha por vídeo (data/hora, legenda, palavras-chave, respostas públicas separadas por `|`, passo a passo do direct). Mudou a data? Edite a célula e deixe o status em `aguardando`. Status: `publicado`, `erro`, `pausado`.
