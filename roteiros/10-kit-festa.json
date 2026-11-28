@@ -1,13 +1,12 @@
 {
  "slug": "10-kit-festa",
  "handle": "@renda272026",
- "conta": "4×R$ 350",
- "total": 1400,
- "legenda_post": "Alugar kit de festa infantil pode render R$ 1.400 por mês 🎈💸\n\n4 festas por mês, R$ 350 cada.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 1.400, lucro R$ 1.080",
+ "legenda_post": "Mil e oitenta reais de lucro por mês alugando kit de festa infantil 🔥\n\nFaz a conta: faturamento de R$ 1.400, custo de R$ 80 por festa, lucro de R$ 1.080 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Alugar kit de festa infantil pode render mil e quatrocentos reais por mês.",
-   "falar": "Alugar kit de festa infantil pode render mil e quatrocentos reais por mês.",
+   "fala": "Mil e oitenta reais de lucro por mês alugando kit de festa infantil.",
+   "falar": "Mil e oitenta reais de lucro por mês alugando kit de festa infantil.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "balao",
-     "size": 260
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.080",
+     "color": "mint",
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "para alugar",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas um detalhe do contrato decide se você lucra ou perde o kit. Fica até o fim.",
+   "falar": "Mas um detalhe do contrato decide se você lucra ou perde o kit. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "O CONTRATO",
+     "color": "orange",
+     "size": 120
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Você monta um kit com mesa, painel e decoração, e aluga pra quem não quer comprar tudo.",
+   "falar": "Você monta um kit com mesa, painel e decoração, e aluga pra quem não quer comprar tudo.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "balao",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "mesa, painel e decoração"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Mães e pais do bairro, buffets e salões de festa.",
+   "falar": "Onde achar cliente? Mães e pais do bairro, buffets e salões de festa.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
      "v": "mint"
     },
     {
      "t": "big",
-     "text": "+ R$ 1.400",
-     "color": "mint",
-     "size": 150
+     "text": "MÃES E PAIS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "BUFFETS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "SALÕES DE FESTA",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de mesa, painel e decoração básica. Dá uns seiscentos reais.",
+   "falar": "Pra começar, você precisa de mesa, painel e decoração básica. Dá uns seiscentos reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
     },
     {
      "t": "chip",
-     "text": "por mês"
+     "text": "mesa"
+    },
+    {
+     "t": "chip",
+     "text": "painel"
+    },
+    {
+     "t": "chip",
+     "text": "decoração básica"
+    },
+    {
+     "t": "big",
+     "text": "R$ 600",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -54,8 +149,8 @@
      "t": "icons",
      "name": "balao",
      "count": 4,
-     "perRow": 5,
-     "size": 120
+     "perRow": 4,
+     "size": 140
     }
    ]
   },
@@ -76,7 +171,7 @@
     },
     {
      "t": "chip",
-     "text": "aluguel por festa"
+     "text": "por festa"
     }
    ]
   },
@@ -95,48 +190,153 @@
     },
     {
      "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora desconta o custo: uns oitenta reais por festa.",
+   "falar": "Agora desconta o custo: uns oitenta reais por festa.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 80",
+     "label": "por festa",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram mil e oitenta reais de lucro no mês.",
+   "falar": "Sobram mil e oitenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.080",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
      "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem funcionário. Só o kit e um grupo de WhatsApp.",
-   "falar": "Sem loja, sem funcionário. Só o kit e um grupo de zap.",
+   "fala": "E se você fizer só metade? Ainda são quinhentos e quarenta reais.",
+   "falar": "E se você fizer só metade? Ainda são quinhentos e quarenta reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 540",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "balao",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "chat",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "funcionário"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: oferece balões, lembrancinhas e montagem completa.",
+   "falar": "Pra ganhar mais: oferece balões, lembrancinhas e montagem completa.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "balões"
+    },
+    {
+     "t": "chip",
+     "text": "lembrancinhas"
+    },
+    {
+     "t": "chip",
+     "text": "montagem completa"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Monta um kit bonito, tira fotos e faz parceria com buffets e salões.",
+   "falar": "Primeiro cliente? Monta um kit bonito, tira fotos e faz parceria com buffets e salões.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · monte um kit"
+    },
+    {
+     "t": "chip",
+     "text": "2 · tire fotos"
+    },
+    {
+     "t": "chip",
+     "text": "3 · faça parcerias",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "O detalhe é o contrato com caução: se o kit voltar estragado, o valor paga o conserto.",
+   "falar": "O detalhe é o contrato com caução: se o kit voltar estragado, o valor paga o conserto.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "contrato"
+    },
+    {
+     "t": "strike",
+     "text": "caução"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

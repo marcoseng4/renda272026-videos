@@ -1,13 +1,12 @@
 {
  "slug": "06-passar-roupa",
  "handle": "@renda272026",
- "conta": "25×R$ 4×22d",
- "total": 2200,
- "legenda_post": "Passar roupa pros vizinhos pode faturar até R$ 2.200 por mês 👕💸\n\n25 peças por dia a R$ 4, 22 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 2.200, lucro R$ 1.650",
+ "legenda_post": "Mil seiscentos e cinquenta reais de lucro por mês passando roupa pros vizinhos 🔥\n\nFaz a conta: faturamento de R$ 2.200, custo de R$ 1 por peça, lucro de R$ 1.650 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Passar roupa pros vizinhos pode faturar até dois mil e duzentos reais por mês.",
-   "falar": "Passar roupa pros vizinhos pode faturar até dois mil e duzentos reais por mês.",
+   "fala": "Mil seiscentos e cinquenta reais de lucro por mês passando roupa pros vizinhos.",
+   "falar": "Mil seiscentos e cinquenta reais de lucro por mês passando roupa pros vizinhos.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "camisa",
-     "size": 260
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.650",
+     "color": "mint",
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "para os vizinhos",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Só que tem uma conta de tempo que decide se vale a pena ou não. Fica até o fim.",
+   "falar": "Só que tem uma conta de tempo que decide se vale a pena ou não. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "A CONTA DE TEMPO",
+     "color": "orange",
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Quase ninguém gosta de passar roupa, e muita gente paga pra não ter esse trabalho.",
+   "falar": "Quase ninguém gosta de passar roupa, e muita gente paga pra não ter esse trabalho.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "camisa",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "ninguém gosta de passar"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Condomínios, famílias ocupadas e grupos do bairro.",
+   "falar": "Onde achar cliente? Condomínios, famílias ocupadas e grupos do bairro.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
      "v": "mint"
     },
     {
      "t": "big",
-     "text": "+ R$ 2.200",
-     "color": "mint",
-     "size": 150
+     "text": "CONDOMÍNIOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "FAMÍLIAS OCUPADAS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "GRUPOS DO BAIRRO",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de um ferro bom, uma tábua firme e cabides. Dá uns cento e cinquenta reais.",
+   "falar": "Pra começar, você precisa de um ferro bom, uma tábua firme e cabides. Dá uns cento e cinquenta reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
     },
     {
      "t": "chip",
-     "text": "faturados por mês"
+     "text": "ferro bom"
+    },
+    {
+     "t": "chip",
+     "text": "tábua firme"
+    },
+    {
+     "t": "chip",
+     "text": "cabides"
+    },
+    {
+     "t": "big",
+     "text": "R$ 150",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -74,35 +169,13 @@
     },
     {
      "t": "chip",
-     "text": "preço do serviço"
+     "text": "preço de venda"
     }
    ]
   },
   {
-   "fala": "São cem reais por dia.",
-   "falar": "São cem reais por dia.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 100",
-     "label": "por dia",
-     "color": "mint"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Vezes vinte e dois dias no mês.",
-   "falar": "Vezes vinte e dois dias no mês.",
+   "fala": "São cem reais por dia, vezes vinte e dois dias. Dá dois mil e duzentos reais.",
+   "falar": "São cem reais por dia, vezes vinte e dois dias. Dá dois mil e duzentos reais.",
    "blocks": [
     {
      "t": "stat",
@@ -116,69 +189,163 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Dá dois mil e duzentos reais.",
-   "falar": "Dá dois mil e duzentos reais.",
-   "blocks": [
-    {
      "t": "line"
     },
     {
      "t": "big",
      "text": "R$ 2.200",
      "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora desconta o custo: uns um reais por peça.",
+   "falar": "Agora desconta o custo: uns um reais por peça.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 1",
+     "label": "por peça",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram mil seiscentos e cinquenta reais de lucro no mês.",
+   "falar": "Sobram mil seiscentos e cinquenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.650",
+     "color": "mint",
      "size": 220
     },
     {
      "t": "chip",
-     "text": "faturados por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem máquina cara. Só um ferro e uma tábua.",
-   "falar": "Sem loja, sem máquina cara. Só um ferro e uma tábua.",
+   "fala": "E se você fizer só metade? Ainda são oitocentos e vinte e cinco reais.",
+   "falar": "E se você fizer só metade? Ainda são oitocentos e vinte e cinco reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 825",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "camisa",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "casa",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "máquina cara"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: oferece entrega em casa, pacote semanal e o serviço de lavar e passar.",
+   "falar": "Pra ganhar mais: oferece entrega em casa, pacote semanal e o serviço de lavar e passar.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "entrega em casa"
+    },
+    {
+     "t": "chip",
+     "text": "pacote semanal"
+    },
+    {
+     "t": "chip",
+     "text": "lavar e passar"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Define o preço por peça, um valor mínimo por pedido e combina o horário de retirada.",
+   "falar": "Primeiro cliente? Define o preço por peça, um valor mínimo por pedido e combina o horário de retirada.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · preço por peça"
+    },
+    {
+     "t": "chip",
+     "text": "2 · mínimo por pedido"
+    },
+    {
+     "t": "chip",
+     "text": "3 · combine a retirada",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "A conta é o tempo: vinte e cinco peças levam umas duas horas. Por isso cobra um valor mínimo por pedido.",
+   "falar": "A conta é o tempo: vinte e cinco peças levam umas duas horas. Por isso cobra um valor mínimo por pedido.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "25 peças ≈ 2 horas"
+    },
+    {
+     "t": "strike",
+     "text": "cobre um mínimo"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

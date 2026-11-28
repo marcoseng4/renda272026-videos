@@ -1,13 +1,12 @@
 {
  "slug": "03-caneca-personalizada",
  "handle": "@renda272026",
- "conta": "3×(R$ 35−R$ 15)×20d",
- "total": 1200,
- "legenda_post": "Caneca personalizada pode render até R$ 1.200 de lucro por mês ☕💸\n\n3 canecas por dia a R$ 35, custo de R$ 15, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 2.100, lucro R$ 1.200",
+ "legenda_post": "Mil e duzentos reais de lucro por mês com caneca personalizada, sem montar fábrica 🔥\n\nFaz a conta: faturamento de R$ 2.100, custo de R$ 15 por caneca, lucro de R$ 1.200 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Caneca personalizada pode render até mil e duzentos reais de lucro por mês.",
-   "falar": "Caneca personalizada pode render até mil e duzentos reais de lucro por mês.",
+   "fala": "Mil e duzentos reais de lucro por mês com caneca personalizada, sem montar fábrica.",
+   "falar": "Mil e duzentos reais de lucro por mês com caneca personalizada, sem montar fábrica.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "caneca",
-     "size": 260
-    },
-    {
-     "t": "chip",
-     "text": "personalizada",
-     "v": "mint"
+     "size": 240
     },
     {
      "t": "big",
      "text": "+ R$ 1.200",
      "color": "mint",
-     "size": 150
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "de lucro por mês"
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Só que existe um jeito de errar que enche a sua casa de caneca parada. Fica até o fim.",
+   "falar": "Só que existe um jeito de errar que enche a sua casa de caneca parada. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "ESTOQUE PARADO",
+     "color": "orange",
+     "size": 120
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Você cria a arte no celular, uma gráfica parceira imprime, e o cliente recebe a caneca pronta.",
+   "falar": "Você cria a arte no celular, uma gráfica parceira imprime, e o cliente recebe a caneca pronta.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "caneca",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "arte + gráfica parceira"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Família e amigos, datas comemorativas e pequenas empresas que querem brinde.",
+   "falar": "Onde achar cliente? Família e amigos, datas comemorativas e pequenas empresas que querem brinde.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "FAMÍLIA E AMIGOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "DATAS COMEMORATIVAS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "PEQUENAS EMPRESAS",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de um aplicativo de arte, uma gráfica parceira e três canecas de teste. Dá uns cento e cinquenta reais.",
+   "falar": "Pra começar, você precisa de um aplicativo de arte, uma gráfica parceira e três canecas de teste. Dá uns cento e cinquenta reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "app de arte"
+    },
+    {
+     "t": "chip",
+     "text": "gráfica parceira"
+    },
+    {
+     "t": "chip",
+     "text": "3 canecas de teste"
+    },
+    {
+     "t": "big",
+     "text": "R$ 150",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -60,8 +155,8 @@
    ]
   },
   {
-   "fala": "Cada uma vendida a trinta e cinco reais.",
-   "falar": "Cada uma vendida a trinta e cinco reais.",
+   "fala": "Cada caneca por trinta e cinco reais.",
+   "falar": "Cada caneca por trinta e cinco reais.",
    "blocks": [
     {
      "t": "icon",
@@ -81,68 +176,12 @@
    ]
   },
   {
-   "fala": "O custo de cada uma? Uns quinze reais.",
-   "falar": "O custo de cada uma? Uns quinze reais.",
+   "fala": "São cento e cinco reais por dia, vezes vinte dias. Dá dois mil e cem reais.",
+   "falar": "São cento e cinco reais por dia, vezes vinte dias. Dá dois mil e cem reais.",
    "blocks": [
     {
-     "t": "chip",
-     "text": "custo",
-     "v": "orange"
-    },
-    {
-     "t": "icon",
-     "name": "caneca",
-     "size": 200
-    },
-    {
      "t": "stat",
-     "op": "−",
-     "value": "R$ 15",
-     "color": "orange"
-    },
-    {
-     "t": "chip",
-     "text": "caneca e impressão"
-    }
-   ]
-  },
-  {
-   "fala": "Sobram vinte reais de lucro por caneca.",
-   "falar": "Sobram vinte reais de lucro por caneca.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "lucro",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 20",
-     "color": "mint"
-    },
-    {
-     "t": "chip",
-     "text": "por caneca"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Três por dia, vinte dias no mês.",
-   "falar": "Três por dia, vinte dias no mês.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 60",
+     "value": "R$ 105",
      "label": "por dia"
     },
     {
@@ -152,16 +191,52 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 2.100",
+     "color": "mint",
      "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
     }
    ]
   },
   {
-   "fala": "Dá mil e duzentos reais.",
-   "falar": "Dá mil e duzentos reais.",
+   "fala": "Agora desconta o custo: uns quinze reais por caneca.",
+   "falar": "Agora desconta o custo: uns quinze reais por caneca.",
    "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 15",
+     "label": "por caneca",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram mil e duzentos reais de lucro no mês.",
+   "falar": "Sobram mil e duzentos reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
     {
      "t": "line"
     },
@@ -173,48 +248,106 @@
     },
     {
      "t": "chip",
-     "text": "de lucro por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem estoque parado, sem sócio. Só fazer sob encomenda.",
-   "falar": "Sem estoque parado, sem sócio. Só fazer sob encomenda.",
+   "fala": "E se você fizer só metade? Ainda são seiscentos reais.",
+   "falar": "E se você fizer só metade? Ainda são seiscentos reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 600",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "caneca",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "celular",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "estoque"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: vende kit com duas canecas, brinde pra empresas e caixa de presente.",
+   "falar": "Pra ganhar mais: vende kit com duas canecas, brinde pra empresas e caixa de presente.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "kit com 2 canecas"
+    },
+    {
+     "t": "chip",
+     "text": "brinde para empresas"
+    },
+    {
+     "t": "chip",
+     "text": "caixa de presente"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Cria três modelos, posta, e só encomenda a impressão depois do pedido.",
+   "falar": "Primeiro cliente? Cria três modelos, posta, e só encomenda a impressão depois do pedido.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · faça 3 modelos"
+    },
+    {
+     "t": "chip",
+     "text": "2 · poste e receba pedidos"
+    },
+    {
+     "t": "chip",
+     "text": "3 · só então encomende",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "O erro é mandar imprimir um monte antes de vender. Sem encomenda, o dinheiro fica parado em caneca.",
+   "falar": "O erro é mandar imprimir um monte antes de vender. Sem encomenda, o dinheiro fica parado em caneca.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "imprimir antes de vender"
+    },
+    {
+     "t": "strike",
+     "text": "dinheiro parado"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

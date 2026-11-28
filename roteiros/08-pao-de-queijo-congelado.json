@@ -1,13 +1,12 @@
 {
  "slug": "08-pao-de-queijo-congelado",
  "handle": "@renda272026",
- "conta": "15×(R$ 20−R$ 9)×20d",
- "total": 3300,
- "legenda_post": "Pão de queijo congelado pode render até R$ 3.300 de lucro por mês 🧀💸\n\n15 pacotes por dia a R$ 20, custo de R$ 9, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 6.000, lucro R$ 3.300",
+ "legenda_post": "Três mil e trezentos reais de lucro por mês vendendo pão de queijo congelado 🔥\n\nFaz a conta: faturamento de R$ 6.000, custo de R$ 9 por pacote, lucro de R$ 3.300 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Pão de queijo congelado pode render até três mil e trezentos reais de lucro por mês.",
-   "falar": "Pão de queijo congelado pode render até três mil e trezentos reais de lucro por mês.",
+   "fala": "Três mil e trezentos reais de lucro por mês vendendo pão de queijo congelado.",
+   "falar": "Três mil e trezentos reais de lucro por mês vendendo pão de queijo congelado.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "pacote",
-     "size": 260
-    },
-    {
-     "t": "chip",
-     "text": "congelado",
-     "v": "mint"
+     "size": 240
     },
     {
      "t": "big",
      "text": "+ R$ 3.300",
      "color": "mint",
-     "size": 150
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "de lucro por mês"
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas antes de vender o primeiro pacote, tem uma regra da sua cidade que você precisa conferir. Fica até o fim.",
+   "falar": "Mas antes de vender o primeiro pacote, tem uma regra da sua cidade que você precisa conferir. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "REGRA DA CIDADE",
+     "color": "orange",
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Você faz em casa, congela em porções, e o cliente só leva pro forno quando quiser.",
+   "falar": "Você faz em casa, congela em porções, e o cliente só leva pro forno quando quiser.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "pacote",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "congelado em porções"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Grupos do bairro, condomínios e escritórios por perto.",
+   "falar": "Onde achar cliente? Grupos do bairro, condomínios e escritórios por perto.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "GRUPOS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "CONDOMÍNIOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "ESCRITÓRIOS POR PERTO",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de embalagens, uma balança e etiquetas. Dá uns duzentos reais.",
+   "falar": "Pra começar, você precisa de embalagens, uma balança e etiquetas. Dá uns duzentos reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "embalagens"
+    },
+    {
+     "t": "chip",
+     "text": "balança"
+    },
+    {
+     "t": "chip",
+     "text": "etiquetas"
+    },
+    {
+     "t": "big",
+     "text": "R$ 200",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -58,8 +153,8 @@
    ]
   },
   {
-   "fala": "Cada um vendido a vinte reais.",
-   "falar": "Cada um vendido a vinte reais.",
+   "fala": "Cada pacote por vinte reais.",
+   "falar": "Cada pacote por vinte reais.",
    "blocks": [
     {
      "t": "icon",
@@ -79,68 +174,12 @@
    ]
   },
   {
-   "fala": "O custo de cada um? Uns nove reais.",
-   "falar": "O custo de cada um? Uns nove reais.",
+   "fala": "São trezentos reais por dia, vezes vinte dias. Dá seis mil reais.",
+   "falar": "São trezentos reais por dia, vezes vinte dias. Dá seis mil reais.",
    "blocks": [
     {
-     "t": "chip",
-     "text": "custo",
-     "v": "orange"
-    },
-    {
-     "t": "icon",
-     "name": "pacote",
-     "size": 200
-    },
-    {
      "t": "stat",
-     "op": "−",
-     "value": "R$ 9",
-     "color": "orange"
-    },
-    {
-     "t": "chip",
-     "text": "ingredientes e embalagem"
-    }
-   ]
-  },
-  {
-   "fala": "Sobram onze reais de lucro por pacote.",
-   "falar": "Sobram onze reais de lucro por pacote.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "lucro",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 11",
-     "color": "mint"
-    },
-    {
-     "t": "chip",
-     "text": "por pacote"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Quinze por dia, vinte dias no mês.",
-   "falar": "Quinze por dia, vinte dias no mês.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 165",
+     "value": "R$ 300",
      "label": "por dia"
     },
     {
@@ -150,16 +189,52 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 6.000",
+     "color": "mint",
      "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
     }
    ]
   },
   {
-   "fala": "Dá três mil e trezentos reais.",
-   "falar": "Dá três mil e trezentos reais.",
+   "fala": "Agora desconta o custo: uns nove reais por pacote.",
+   "falar": "Agora desconta o custo: uns nove reais por pacote.",
    "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 9",
+     "label": "por pacote",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram três mil e trezentos reais de lucro no mês.",
+   "falar": "Sobram três mil e trezentos reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
     {
      "t": "line"
     },
@@ -171,48 +246,106 @@
     },
     {
      "t": "chip",
-     "text": "de lucro por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem sócio. Só o freezer e um grupo de WhatsApp.",
-   "falar": "Sem loja, sem sócio. Só o freezer e um grupo de zap.",
+   "fala": "E se você fizer só metade? Ainda são mil seiscentos e cinquenta reais.",
+   "falar": "E se você fizer só metade? Ainda são mil seiscentos e cinquenta reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.650",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "pacote",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "chat",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: vende kit de café da manhã, pacote família e encomenda pra festa.",
+   "falar": "Pra ganhar mais: vende kit de café da manhã, pacote família e encomenda pra festa.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "kit café da manhã"
+    },
+    {
+     "t": "chip",
+     "text": "pacote família"
+    },
+    {
+     "t": "chip",
+     "text": "encomenda de festa"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Testa a receita, vende por encomenda no grupo, e entrega congelado com instrução de preparo.",
+   "falar": "Primeiro cliente? Testa a receita, vende por encomenda no grupo, e entrega congelado com instrução de preparo.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · teste a receita"
+    },
+    {
+     "t": "chip",
+     "text": "2 · venda por encomenda"
+    },
+    {
+     "t": "chip",
+     "text": "3 · entregue congelado",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "A regra é a vigilância sanitária: procura a prefeitura pra saber o que a venda de alimentos exige.",
+   "falar": "A regra é a vigilância sanitária: procura a prefeitura pra saber o que a venda de alimentos exige.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "vigilância sanitária"
+    },
+    {
+     "t": "strike",
+     "text": "regras da cidade"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

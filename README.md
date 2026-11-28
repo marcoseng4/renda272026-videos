@@ -10,16 +10,17 @@ Google Apps Script (apps-script/Code.gs) ──► Instagram Graph API
    publica Reels agendados · responde comentários · responde mensagens
 ```
 
-## Produzir vídeos
+## Produzir vídeos (~1 minuto cada)
 ```
-python3 ferramentas/gerar_voz.py roteiros/01-brigadeiro-gourmet.json        # Voicebox aberto
-python3 ferramentas/adicionar_fundo.py 01-brigadeiro-gourmet
-npx remotion render src/index.ts Renda videos/01-brigadeiro-gourmet.mp4 --props=roteiros/01-brigadeiro-gourmet.render.json
-# ou vários de uma vez:
-bash ferramentas/produzir_lote.sh roteiros/0[3-9]-*.json roteiros/10-*.json
-python3 ferramentas/gerar_agenda.py --inicio 2026-11-30 --hora 12:00      # atualiza agenda.json
+python3 ferramentas/gerar_roteiros60.py                  # (re)gera os 10 roteiros a partir dos dados do arquivo
+bash ferramentas/produzir_lote.sh roteiros/0[1-9]-*.json roteiros/10-*.json   # voz + trilha + render -> videos/
+python3 ferramentas/gerar_agenda.py --inicio 2026-11-30 --hora 12:00          # atualiza agenda.json
 ```
-Depois: `git add -A && git commit && git push`. O Apps Script lê `agenda.json` e os vídeos direto do GitHub.
+- **Voz:** Luciana (pt-BR do macOS), com velocidade ajustada automaticamente para fechar perto de 62 s (`--alvo`).
+  `VOZ_MOTOR=voicebox` usa o Voicebox/Kokoro; `VOZ_MAC=<nome>` troca a voz do macOS.
+- Um vídeo só: `python3 ferramentas/gerar_voz.py roteiros/X.json --alvo 62`, depois `adicionar_fundo.py X` e
+  `npx remotion render src/index.ts Renda videos/X.mp4 --props=roteiros/X.render.json`.
+- Depois: `git add -A && git commit && git push`. O Apps Script lê `agenda.json` e os vídeos do GitHub Pages.
 
 ## Configurar o Apps Script (uma vez)
 1. Em script.google.com, crie um projeto. Cole o conteúdo de `apps-script/Code.gs`. Em Configurações do projeto, marque "Mostrar arquivo de manifesto" e cole `apps-script/appsscript.json`.
@@ -29,8 +30,8 @@ Depois: `git add -A && git commit && git push`. O Apps Script lê `agenda.json` 
 |---|---|
 | `ACCESS_TOKEN` | token de acesso do app (usuário do sistema), gerado no painel do Meta |
 | `IG_USER_ID` | ID numérico da conta Instagram profissional `renda272026` |
-| `AGENDA_URL` | `https://raw.githubusercontent.com/<usuario>/<repo>/main/agenda.json` |
-| `VIDEO_BASE_URL` | `https://raw.githubusercontent.com/<usuario>/<repo>/main/` (termina com `/`) |
+| `AGENDA_URL` | `https://marcoseng4.github.io/renda272026-videos/agenda.json` |
+| `VIDEO_BASE_URL` | `https://marcoseng4.github.io/renda272026-videos/` (termina com `/`) |
 | `MODO` | `TESTE` (padrão) ou `REAL` |
 | `GRAPH_VERSION` | opcional, padrão `v23.0` |
 | `MAX_RESPOSTAS_POR_EXECUCAO` | opcional, padrão `10` |
@@ -50,5 +51,5 @@ Depois: `git add -A && git commit && git push`. O Apps Script lê `agenda.json` 
 
 ## Limites
 - Em modo de desenvolvimento do app, só a sua conta (testador) funciona. Atender o público geral exige revisão do app pela Meta.
-- O repositório precisa ser **público** para o Instagram baixar os vídeos.
+- O repositório precisa ser **público** e os vídeos são lidos pelo **GitHub Pages** (serve `video/mp4`; o `raw.githubusercontent.com` serve `octet-stream`, que o Instagram pode recusar). Depois de um `git push`, o Pages leva ~1 a 2 min para atualizar.
 - O Apps Script verifica a cada 10–15 min (não é instantâneo).

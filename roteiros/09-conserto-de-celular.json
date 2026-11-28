@@ -1,13 +1,12 @@
 {
  "slug": "09-conserto-de-celular",
  "handle": "@renda272026",
- "conta": "2×R$ 90×22d",
- "total": 3960,
- "legenda_post": "Consertar celular pode dar até R$ 3.960 de lucro por mês 🔧💸\n\n2 reparos por dia com R$ 90 de lucro, 22 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 6.600, lucro R$ 3.960",
+ "legenda_post": "Três mil novecentos e sessenta reais de lucro por mês consertando celular 🔥\n\nFaz a conta: faturamento de R$ 6.600, custo de R$ 60 por reparo, lucro de R$ 3.960 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Consertar celular pode dar até três mil novecentos e sessenta reais de lucro por mês.",
-   "falar": "Consertar celular pode dar até três mil novecentos e sessenta reais de lucro por mês.",
+   "fala": "Três mil novecentos e sessenta reais de lucro por mês consertando celular.",
+   "falar": "Três mil novecentos e sessenta reais de lucro por mês consertando celular.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "celular",
-     "size": 260
-    },
-    {
-     "t": "chip",
-     "text": "de celular",
-     "v": "mint"
+     "size": 240
     },
     {
      "t": "big",
      "text": "+ R$ 3.960",
      "color": "mint",
-     "size": 150
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "de lucro por mês"
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "E a parte que mais pesa não é a peça nem a ferramenta. Fica até o fim.",
+   "falar": "E a parte que mais pesa não é a peça nem a ferramenta. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "O QUE MAIS PESA",
+     "color": "orange",
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Tela quebrada e bateria fraca acontecem todo dia, e quem resolve rápido tem fila de clientes.",
+   "falar": "Tela quebrada e bateria fraca acontecem todo dia, e quem resolve rápido tem fila de clientes.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "celular",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "tela e bateria"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Grupos do bairro, lojas de acessórios e indicação de clientes.",
+   "falar": "Onde achar cliente? Grupos do bairro, lojas de acessórios e indicação de clientes.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "GRUPOS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "LOJAS DE ACESSÓRIOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "INDICAÇÃO DE CLIENTES",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de um curso de reparo, ferramentas e peças de fornecedor confiável. Dá uns oitocentos reais.",
+   "falar": "Pra começar, você precisa de um curso de reparo, ferramentas e peças de fornecedor confiável. Dá uns oitocentos reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "curso de reparo"
+    },
+    {
+     "t": "chip",
+     "text": "ferramentas"
+    },
+    {
+     "t": "chip",
+     "text": "peças confiáveis"
+    },
+    {
+     "t": "big",
+     "text": "R$ 800",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -60,8 +155,8 @@
    ]
   },
   {
-   "fala": "Cada reparo por noventa reais de lucro.",
-   "falar": "Cada reparo por noventa reais de lucro.",
+   "fala": "Cada reparo por cento e cinquenta reais.",
+   "falar": "Cada reparo por cento e cinquenta reais.",
    "blocks": [
     {
      "t": "icon",
@@ -71,44 +166,22 @@
     {
      "t": "stat",
      "op": "×",
-     "value": "R$ 90",
+     "value": "R$ 150",
      "color": "mint"
     },
     {
      "t": "chip",
-     "text": "de lucro cada"
+     "text": "preço de venda"
     }
    ]
   },
   {
-   "fala": "São cento e oitenta reais por dia.",
-   "falar": "São cento e oitenta reais por dia.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 180",
-     "label": "por dia",
-     "color": "mint"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Vezes vinte e dois dias no mês.",
-   "falar": "Vezes vinte e dois dias no mês.",
+   "fala": "São trezentos reais por dia, vezes vinte e dois dias. Dá seis mil e seiscentos reais.",
+   "falar": "São trezentos reais por dia, vezes vinte e dois dias. Dá seis mil e seiscentos reais.",
    "blocks": [
     {
      "t": "stat",
-     "value": "R$ 180",
+     "value": "R$ 300",
      "label": "por dia"
     },
     {
@@ -118,16 +191,52 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
-     "size": 220
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 6.600",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
     }
    ]
   },
   {
-   "fala": "Dá três mil novecentos e sessenta reais.",
-   "falar": "Dá três mil novecentos e sessenta reais.",
+   "fala": "Agora desconta o custo: uns sessenta reais por reparo.",
+   "falar": "Agora desconta o custo: uns sessenta reais por reparo.",
    "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 60",
+     "label": "por reparo",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram três mil novecentos e sessenta reais de lucro no mês.",
+   "falar": "Sobram três mil novecentos e sessenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
     {
      "t": "line"
     },
@@ -139,48 +248,106 @@
     },
     {
      "t": "chip",
-     "text": "de lucro por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem sócio. Só ferramentas e um curso de reparo.",
-   "falar": "Sem loja, sem sócio. Só ferramentas e um curso de reparo.",
+   "fala": "E se você fizer só metade? Ainda são mil novecentos e oitenta reais.",
+   "falar": "E se você fizer só metade? Ainda são mil novecentos e oitenta reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.980",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "celular",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "casa",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: vende película, capinha e faz limpeza interna.",
+   "falar": "Pra ganhar mais: vende película, capinha e faz limpeza interna.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "película"
+    },
+    {
+     "t": "chip",
+     "text": "capinha"
+    },
+    {
+     "t": "chip",
+     "text": "limpeza interna"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Faz o curso, compra peças boas e registra cada serviço pra controlar custo e lucro.",
+   "falar": "Primeiro cliente? Faz o curso, compra peças boas e registra cada serviço pra controlar custo e lucro.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · faça o curso"
+    },
+    {
+     "t": "chip",
+     "text": "2 · compre peças boas"
+    },
+    {
+     "t": "chip",
+     "text": "3 · registre cada serviço",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "O que mais pesa é a garantia: se o aparelho voltar com defeito, você conserta de graça. Coloca isso no preço.",
+   "falar": "O que mais pesa é a garantia: se o aparelho voltar com defeito, você conserta de graça. Coloca isso no preço.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "garantia"
+    },
+    {
+     "t": "strike",
+     "text": "preço certo"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

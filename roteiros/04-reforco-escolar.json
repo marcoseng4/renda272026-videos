@@ -1,13 +1,12 @@
 {
  "slug": "04-reforco-escolar",
  "handle": "@renda272026",
- "conta": "8×R$ 180",
- "total": 1440,
- "legenda_post": "Dar reforço escolar em casa pode render R$ 1.440 por mês 📚💸\n\n8 alunos pagando R$ 180 de mensalidade.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 1.440, lucro R$ 1.280",
+ "legenda_post": "Mil duzentos e oitenta reais de lucro por mês dando reforço escolar na sua própria casa 🔥\n\nFaz a conta: faturamento de R$ 1.440, custo de R$ 20 por aluno, lucro de R$ 1.280 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Dar reforço escolar em casa pode render mil quatrocentos e quarenta reais por mês.",
-   "falar": "Dar reforço escolar em casa pode render mil quatrocentos e quarenta reais por mês.",
+   "fala": "Mil duzentos e oitenta reais de lucro por mês dando reforço escolar na sua própria casa.",
+   "falar": "Mil duzentos e oitenta reais de lucro por mês dando reforço escolar na sua própria casa.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "livro",
-     "size": 260
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.280",
+     "color": "mint",
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "escolar em casa",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas tem um passo antes da primeira aula que muita gente pula. Fica até o fim.",
+   "falar": "Mas tem um passo antes da primeira aula que muita gente pula. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "O PASSO QUE PULAM",
+     "color": "orange",
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Você ensina a matéria que domina, em pequenos grupos, em horários que cabem na sua rotina.",
+   "falar": "Você ensina a matéria que domina, em pequenos grupos, em horários que cabem na sua rotina.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "livro",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "matéria que você domina"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Grupos de pais do bairro, escolas por perto e vizinhos com filhos.",
+   "falar": "Onde achar cliente? Grupos de pais do bairro, escolas por perto e vizinhos com filhos.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
      "v": "mint"
     },
     {
      "t": "big",
-     "text": "+ R$ 1.440",
-     "color": "mint",
-     "size": 150
+     "text": "GRUPOS DE PAIS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "ESCOLAS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "VIZINHOS",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de mesa, cadeiras, um quadro e material impresso. Dá uns cem reais.",
+   "falar": "Pra começar, você precisa de mesa, cadeiras, um quadro e material impresso. Dá uns cem reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
     },
     {
      "t": "chip",
-     "text": "por mês"
+     "text": "mesa e cadeiras"
+    },
+    {
+     "t": "chip",
+     "text": "quadro"
+    },
+    {
+     "t": "chip",
+     "text": "material impresso"
+    },
+    {
+     "t": "big",
+     "text": "R$ 100",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -54,8 +149,8 @@
      "t": "icons",
      "name": "pessoa",
      "count": 8,
-     "perRow": 5,
-     "size": 120
+     "perRow": 4,
+     "size": 140
     }
    ]
   },
@@ -76,7 +171,7 @@
     },
     {
      "t": "chip",
-     "text": "mensalidade por aluno"
+     "text": "por aluno"
     }
    ]
   },
@@ -95,48 +190,157 @@
     },
     {
      "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora desconta o custo: uns vinte reais por aluno.",
+   "falar": "Agora desconta o custo: uns vinte reais por aluno.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 20",
+     "label": "por aluno",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram mil duzentos e oitenta reais de lucro no mês.",
+   "falar": "Sobram mil duzentos e oitenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.280",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
      "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem escola, sem sócio. Só uma mesa e o que você já sabe.",
-   "falar": "Sem escola, sem sócio. Só uma mesa e o que você já sabe.",
+   "fala": "E se você fizer só metade? Ainda são seiscentos e quarenta reais.",
+   "falar": "E se você fizer só metade? Ainda são seiscentos e quarenta reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 640",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "livro",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "pessoa",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "escola"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: oferece aula extra antes das provas, grupo nas férias e plano de estudo.",
+   "falar": "Pra ganhar mais: oferece aula extra antes das provas, grupo nas férias e plano de estudo.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "aula antes da prova"
+    },
+    {
+     "t": "chip",
+     "text": "grupo nas férias"
+    },
+    {
+     "t": "chip",
+     "text": "plano de estudo"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Faz uma aula experimental, combina dias e valor, e cobra o mês antes.",
+   "falar": "Primeiro cliente? Faz uma aula experimental, combina dias e valor, e cobra o mês antes.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · aula experimental"
+    },
+    {
+     "t": "chip",
+     "text": "2 · combine dias e valor"
+    },
+    {
+     "t": "chip",
+     "text": "3 · cobre antes",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "O passo que muita gente pula é combinar tudo por escrito: valor, dias e o que acontece se faltar.",
+   "falar": "O passo que muita gente pula é combinar tudo por escrito: valor, dias e o que acontece se faltar.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "valor"
+    },
+    {
+     "t": "strike",
+     "text": "dias"
+    },
+    {
+     "t": "strike",
+     "text": "o que acontece se faltar"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

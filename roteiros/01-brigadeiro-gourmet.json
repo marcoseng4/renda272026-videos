@@ -1,38 +1,133 @@
 {
  "slug": "01-brigadeiro-gourmet",
  "handle": "@renda272026",
- "conta": "50×(R$ 5−R$ 2)×20d",
- "total": 3000,
- "legenda_post": "Brigadeiro gourmet pode render até R$ 3.000 de lucro por mês 🍫💸\n\n50 doces por dia, R$ 5 cada, R$ 2 de custo, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 5.000, lucro R$ 3.000",
+ "legenda_post": "Três mil reais de lucro por mês vendendo brigadeiro, sem loja e sem sócio 🔥\n\nFaz a conta: faturamento de R$ 5.000, custo de R$ 2 por doce, lucro de R$ 3.000 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Brigadeiro gourmet pode render até três mil reais de lucro por mês.",
-   "falar": "Brigadeiro gourmet pode render até três mil reais de lucro por mês.",
+   "fala": "Três mil reais de lucro por mês vendendo brigadeiro, sem loja e sem sócio.",
+   "falar": "Três mil reais de lucro por mês vendendo brigadeiro, sem loja e sem sócio.",
    "blocks": [
     {
      "t": "big",
      "text": "BRIGADEIRO",
-     "size": 150
+     "size": 140
     },
     {
      "t": "icon",
      "name": "doce",
-     "size": 260
-    },
-    {
-     "t": "chip",
-     "text": "vendendo doces",
-     "v": "mint"
+     "size": 240
     },
     {
      "t": "big",
      "text": "+ R$ 3.000",
      "color": "mint",
-     "size": 150
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "de lucro por mês"
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas existe um erro no preço do doce que transforma esse lucro em prejuízo. Fica até o fim.",
+   "falar": "Mas existe um erro no preço do doce que transforma esse lucro em prejuízo. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "ERRO NO PREÇO",
+     "color": "orange",
+     "size": 120
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "A ideia é simples: você produz em casa e vende por encomenda para quem mora perto.",
+   "falar": "A ideia é simples: você produz em casa e vende por encomenda para quem mora perto.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "doce",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "produz em casa"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Grupos do bairro, condomínios e quem está organizando aniversário.",
+   "falar": "Onde achar cliente? Grupos do bairro, condomínios e quem está organizando aniversário.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "GRUPOS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "CONDOMÍNIOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "FESTAS E ANIVERSÁRIOS",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de chocolate, embalagens bonitas e forminhas. Dá uns duzentos reais.",
+   "falar": "Pra começar, você precisa de chocolate, embalagens bonitas e forminhas. Dá uns duzentos reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "chocolate"
+    },
+    {
+     "t": "chip",
+     "text": "embalagens"
+    },
+    {
+     "t": "chip",
+     "text": "forminhas"
+    },
+    {
+     "t": "big",
+     "text": "R$ 200",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -58,8 +153,8 @@
    ]
   },
   {
-   "fala": "Cada um vendido a cinco reais.",
-   "falar": "Cada um vendido a cinco reais.",
+   "fala": "Cada doce por cinco reais.",
+   "falar": "Cada doce por cinco reais.",
    "blocks": [
     {
      "t": "icon",
@@ -79,68 +174,12 @@
    ]
   },
   {
-   "fala": "O custo de cada um? Uns dois reais.",
-   "falar": "O custo de cada um? Uns dois reais.",
+   "fala": "São duzentos e cinquenta reais por dia, vezes vinte dias. Dá cinco mil reais.",
+   "falar": "São duzentos e cinquenta reais por dia, vezes vinte dias. Dá cinco mil reais.",
    "blocks": [
     {
-     "t": "chip",
-     "text": "custo",
-     "v": "orange"
-    },
-    {
-     "t": "icon",
-     "name": "doce",
-     "size": 200
-    },
-    {
      "t": "stat",
-     "op": "−",
-     "value": "R$ 2",
-     "color": "orange"
-    },
-    {
-     "t": "chip",
-     "text": "ingredientes e embalagem"
-    }
-   ]
-  },
-  {
-   "fala": "Sobram três reais de lucro por doce.",
-   "falar": "Sobram três reais de lucro por doce.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "lucro",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 3",
-     "color": "mint"
-    },
-    {
-     "t": "chip",
-     "text": "por doce"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Cinquenta por dia, vinte dias no mês.",
-   "falar": "Cinquenta por dia, vinte dias no mês.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 150",
+     "value": "R$ 250",
      "label": "por dia"
     },
     {
@@ -150,16 +189,52 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 5.000",
+     "color": "mint",
      "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
     }
    ]
   },
   {
-   "fala": "Dá três mil reais.",
-   "falar": "Dá três mil reais.",
+   "fala": "Agora desconta o custo: uns dois reais por doce.",
+   "falar": "Agora desconta o custo: uns dois reais por doce.",
    "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 2",
+     "label": "por doce",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram três mil reais de lucro no mês.",
+   "falar": "Sobram três mil reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
     {
      "t": "line"
     },
@@ -171,48 +246,110 @@
     },
     {
      "t": "chip",
-     "text": "de lucro por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem sócio. Só a sua cozinha e o celular.",
-   "falar": "Sem loja, sem sócio. Só a sua cozinha e o celular.",
+   "fala": "E se você fizer só metade? Ainda são mil e quinhentos reais.",
+   "falar": "E se você fizer só metade? Ainda são mil e quinhentos reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.500",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "casa",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "celular",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: vende caixa de presente, kit para festa e aposta em datas especiais.",
+   "falar": "Pra ganhar mais: vende caixa de presente, kit para festa e aposta em datas especiais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "caixa de presente"
+    },
+    {
+     "t": "chip",
+     "text": "kit para festa"
+    },
+    {
+     "t": "chip",
+     "text": "datas especiais"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Faz vinte doces de teste, posta as fotos nos grupos e pede indicação a cada entrega.",
+   "falar": "Primeiro cliente? Faz vinte doces de teste, posta as fotos nos grupos e pede indicação a cada entrega.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · teste com 20 doces"
+    },
+    {
+     "t": "chip",
+     "text": "2 · poste as fotos"
+    },
+    {
+     "t": "chip",
+     "text": "3 · peça indicação",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "O erro é esquecer a embalagem, o gás e o seu tempo na hora de fixar o preço.",
+   "falar": "O erro é esquecer a embalagem, o gás e o seu tempo na hora de fixar o preço.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "embalagem"
+    },
+    {
+     "t": "strike",
+     "text": "gás"
+    },
+    {
+     "t": "strike",
+     "text": "o seu tempo"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

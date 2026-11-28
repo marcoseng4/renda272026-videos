@@ -32,3 +32,10 @@ Regra: a 1ª frase tem número, promessa concreta e uma lacuna de curiosidade. E
 | 10 | Kit festa | "Mil e quatrocentos reais alugando kit de festa." | "Toda festa infantil precisa disso." | "Faz a conta: 4 festas × R$ 350." |
 
 Nota: os números são ilustrativos. Não prometa resultado garantido.
+
+## Gancho em 2 partes (usado nos vídeos de 1 minuto)
+1. **Cena 1, resultado + barreira removida:** "{R$ lucro} de lucro por mês {fazendo X}, sem {ponto/loja/sócio}." Número gigante na tela.
+2. **Cena 2, lacuna de curiosidade que será cumprida:** "Mas existe {um erro / uma regra / um detalhe} que {consequência}. Fica até o fim." A cena 14 entrega exatamente isso (o erro).
+3. **Re-gancho na cena 9:** "Agora desconta o custo" (a conta muda de faturamento para lucro).
+4. **Realismo na cena 11:** "E se você fizer só metade? Ainda são {R$}." (reduz a desconfiança)
+Regra: o gancho B só pode prometer o que o vídeo realmente mostra.

@@ -1,13 +1,12 @@
 {
  "slug": "05-passeador-de-caes",
  "handle": "@renda272026",
- "conta": "6×R$ 25×22d",
- "total": 3300,
- "legenda_post": "Passear com cachorro dos vizinhos pode faturar até R$ 3.300 por mês 🐶💸\n\n6 cães por dia a R$ 25, 22 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 3.300, lucro R$ 2.640",
+ "legenda_post": "Dois mil seiscentos e quarenta reais de lucro por mês passeando com o cachorro dos vizinhos 🔥\n\nFaz a conta: faturamento de R$ 3.300, custo de R$ 5 por passeio, lucro de R$ 2.640 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Passear com cachorro dos vizinhos pode faturar até três mil e trezentos reais por mês.",
-   "falar": "Passear com cachorro dos vizinhos pode faturar até três mil e trezentos reais por mês.",
+   "fala": "Dois mil seiscentos e quarenta reais de lucro por mês passeando com o cachorro dos vizinhos.",
+   "falar": "Dois mil seiscentos e quarenta reais de lucro por mês passeando com o cachorro dos vizinhos.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "pata",
-     "size": 260
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 2.640",
+     "color": "mint",
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "de cachorros",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas existe uma regra de segurança que você precisa combinar antes do primeiro passeio. Fica até o fim.",
+   "falar": "Mas existe uma regra de segurança que você precisa combinar antes do primeiro passeio. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "REGRA DE SEGURANÇA",
+     "color": "orange",
+     "size": 100
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Muita gente trabalha o dia todo e não tem tempo de passear com o cachorro. Você resolve isso.",
+   "falar": "Muita gente trabalha o dia todo e não tem tempo de passear com o cachorro. Você resolve isso.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "pata",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "você resolve o passeio"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Prédios, condomínios, grupos do bairro e clínicas veterinárias.",
+   "falar": "Onde achar cliente? Prédios, condomínios, grupos do bairro e clínicas veterinárias.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
      "v": "mint"
     },
     {
      "t": "big",
-     "text": "+ R$ 3.300",
-     "color": "mint",
-     "size": 150
+     "text": "PRÉDIOS E CONDOMÍNIOS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "GRUPOS DO BAIRRO",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "CLÍNICAS VETERINÁRIAS",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de guia reserva, sacolinhas e uma bolsa de apoio. Dá uns cem reais.",
+   "falar": "Pra começar, você precisa de guia reserva, sacolinhas e uma bolsa de apoio. Dá uns cem reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
     },
     {
      "t": "chip",
-     "text": "faturados por mês"
+     "text": "guia reserva"
+    },
+    {
+     "t": "chip",
+     "text": "sacolinhas"
+    },
+    {
+     "t": "chip",
+     "text": "bolsa de apoio"
+    },
+    {
+     "t": "big",
+     "text": "R$ 100",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -76,35 +171,13 @@
     },
     {
      "t": "chip",
-     "text": "preço do serviço"
+     "text": "preço de venda"
     }
    ]
   },
   {
-   "fala": "São cento e cinquenta reais por dia.",
-   "falar": "São cento e cinquenta reais por dia.",
-   "blocks": [
-    {
-     "t": "chip",
-     "text": "faz a conta",
-     "v": "mint"
-    },
-    {
-     "t": "stat",
-     "value": "R$ 150",
-     "label": "por dia",
-     "color": "mint"
-    },
-    {
-     "t": "icon",
-     "name": "moeda",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Vezes vinte e dois dias no mês.",
-   "falar": "Vezes vinte e dois dias no mês.",
+   "fala": "São cento e cinquenta reais por dia, vezes vinte e dois dias. Dá três mil e trezentos reais.",
+   "falar": "São cento e cinquenta reais por dia, vezes vinte e dois dias. Dá três mil e trezentos reais.",
    "blocks": [
     {
      "t": "stat",
@@ -118,69 +191,167 @@
      "label": "dias no mês"
     },
     {
-     "t": "icon",
-     "name": "calendario",
-     "size": 220
-    }
-   ]
-  },
-  {
-   "fala": "Dá três mil e trezentos reais.",
-   "falar": "Dá três mil e trezentos reais.",
-   "blocks": [
-    {
      "t": "line"
     },
     {
      "t": "big",
      "text": "R$ 3.300",
      "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora desconta o custo: uns cinco reais por passeio.",
+   "falar": "Agora desconta o custo: uns cinco reais por passeio.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 5",
+     "label": "por passeio",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram dois mil seiscentos e quarenta reais de lucro no mês.",
+   "falar": "Sobram dois mil seiscentos e quarenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 2.640",
+     "color": "mint",
      "size": 220
     },
     {
      "t": "chip",
-     "text": "faturados por mês",
+     "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem loja, sem sócio. Só uma guia e o celular.",
-   "falar": "Sem loja, sem sócio. Só uma guia e o celular.",
+   "fala": "E se você fizer só metade? Ainda são mil trezentos e vinte reais.",
+   "falar": "E se você fizer só metade? Ainda são mil trezentos e vinte reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.320",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "pata",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "celular",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "loja"
-    },
-    {
-     "t": "strike",
-     "text": "sócio"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: oferece passeio mais longo, visita ao pet quando o dono viaja e banho rápido.",
+   "falar": "Pra ganhar mais: oferece passeio mais longo, visita ao pet quando o dono viaja e banho rápido.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "passeio mais longo"
+    },
+    {
+     "t": "chip",
+     "text": "visita ao pet"
+    },
+    {
+     "t": "chip",
+     "text": "banho rápido"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Cadastra cada cão, combina horário e rota, e manda uma foto no fim de cada passeio.",
+   "falar": "Primeiro cliente? Cadastra cada cão, combina horário e rota, e manda uma foto no fim de cada passeio.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · cadastre o cão"
+    },
+    {
+     "t": "chip",
+     "text": "2 · combine horário e rota"
+    },
+    {
+     "t": "chip",
+     "text": "3 · mande foto",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "A regra é combinar por escrito: coleira firme, vacinas em dia e o contato do veterinário.",
+   "falar": "A regra é combinar por escrito: coleira firme, vacinas em dia e o contato do veterinário.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "coleira firme"
+    },
+    {
+     "t": "strike",
+     "text": "vacinas em dia"
+    },
+    {
+     "t": "strike",
+     "text": "contato do veterinário"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",

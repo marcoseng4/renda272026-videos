@@ -1,13 +1,12 @@
 {
  "slug": "07-instagram-para-comercio",
  "handle": "@renda272026",
- "conta": "3×R$ 400",
- "total": 1200,
- "legenda_post": "Cuidar do Instagram de comércio local pode render R$ 1.200 por mês 📱💸\n\n3 clientes pagando R$ 400 por mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "conta": "faturamento R$ 1.200, lucro R$ 1.050",
+ "legenda_post": "Mil e cinquenta reais de lucro por mês cuidando do Instagram de três lojinhas do seu bairro 🔥\n\nFaz a conta: faturamento de R$ 1.200, custo de R$ 50 por cliente, lucro de R$ 1.050 no mês. Veja no vídeo o erro que derruba o lucro.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
  "scenes": [
   {
-   "fala": "Cuidar do Instagram de comércio local pode render mil e duzentos reais por mês.",
-   "falar": "Cuidar do Instagram de comércio local pode render mil e duzentos reais por mês.",
+   "fala": "Mil e cinquenta reais de lucro por mês cuidando do Instagram de três lojinhas do seu bairro.",
+   "falar": "Mil e cinquenta reais de lucro por mês cuidando do Instagram de três lojinhas do seu bairro.",
    "blocks": [
     {
      "t": "big",
@@ -17,22 +16,118 @@
     {
      "t": "icon",
      "name": "celular",
-     "size": 260
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.050",
+     "color": "mint",
+     "size": 190
     },
     {
      "t": "chip",
-     "text": "para comércio local",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas você precisa mostrar uma coisa antes de cobrar o primeiro cliente. Fica até o fim.",
+   "falar": "Mas você precisa mostrar uma coisa antes de cobrar o primeiro cliente. Fica até o fim.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "A PROVA ANTES",
+     "color": "orange",
+     "size": 120
+    },
+    {
+     "t": "chip",
+     "text": "e eu mostro como evitar"
+    }
+   ]
+  },
+  {
+   "fala": "Muito comércio de bairro posta pouco ou nada. Você cuida do perfil por eles, por mensalidade.",
+   "falar": "Muito comércio de bairro posta pouco ou nada. Você cuida do perfil por eles, por mensalidade.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "celular",
+     "size": 240
+    },
+    {
+     "t": "chip",
+     "text": "você cuida do perfil"
+    }
+   ]
+  },
+  {
+   "fala": "Onde achar cliente? Padarias, salões, lojinhas e restaurantes do seu bairro.",
+   "falar": "Onde achar cliente? Padarias, salões, lojinhas e restaurantes do seu bairro.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
      "v": "mint"
     },
     {
      "t": "big",
-     "text": "+ R$ 1.200",
-     "color": "mint",
-     "size": 150
+     "text": "PADARIAS",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "SALÕES",
+     "size": 84
+    },
+    {
+     "t": "big",
+     "text": "LOJAS DE BAIRRO",
+     "size": 84
+    }
+   ]
+  },
+  {
+   "fala": "Pra começar, você precisa de celular, um aplicativo de edição e uma agenda de posts. Dá uns cem reais.",
+   "falar": "Pra começar, você precisa de celular, um aplicativo de edição e uma agenda de posts. Dá uns cem reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra começar",
+     "v": "mint"
     },
     {
      "t": "chip",
-     "text": "por mês"
+     "text": "celular"
+    },
+    {
+     "t": "chip",
+     "text": "app de edição"
+    },
+    {
+     "t": "chip",
+     "text": "agenda de posts"
+    },
+    {
+     "t": "big",
+     "text": "R$ 100",
+     "color": "orange",
+     "size": 140
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
     }
    ]
   },
@@ -54,8 +149,8 @@
      "t": "icons",
      "name": "casa",
      "count": 3,
-     "perRow": 5,
-     "size": 120
+     "perRow": 4,
+     "size": 140
     }
    ]
   },
@@ -76,7 +171,7 @@
     },
     {
      "t": "chip",
-     "text": "mensalidade por cliente"
+     "text": "por cliente"
     }
    ]
   },
@@ -95,48 +190,153 @@
     },
     {
      "t": "chip",
+     "text": "faturamento",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora desconta o custo: uns cinquenta reais por cliente.",
+   "falar": "Agora desconta o custo: uns cinquenta reais por cliente.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "agora desconta",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 50",
+     "label": "por cliente",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "o custo de cada um"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram mil e cinquenta reais de lucro no mês.",
+   "falar": "Sobram mil e cinquenta reais de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.050",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
      "text": "por mês",
      "v": "mint"
     }
    ]
   },
   {
-   "fala": "Sem escritório, sem funcionário. Só o celular e criatividade.",
-   "falar": "Sem escritório, sem funcionário. Só o celular e criatividade.",
+   "fala": "E se você fizer só metade? Ainda são quinhentos e vinte e cinco reais.",
+   "falar": "E se você fizer só metade? Ainda são quinhentos e vinte e cinco reais.",
    "blocks": [
     {
      "t": "chip",
-     "text": "só uma coisa",
+     "text": "e se for só metade?"
+    },
+    {
+     "t": "big",
+     "text": "R$ 525",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "ainda vale a pena",
      "v": "mint"
-    },
-    {
-     "t": "row",
-     "items": [
-      {
-       "t": "icon",
-       "name": "celular",
-       "size": 200
-      },
-      {
-       "t": "icon",
-       "name": "chat",
-       "size": 200
-      }
-     ]
-    },
-    {
-     "t": "strike",
-     "text": "escritório"
-    },
-    {
-     "t": "strike",
-     "text": "funcionário"
     }
    ]
   },
   {
-   "fala": "Comenta RENDA que eu te mando o passo a passo.",
-   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "fala": "Pra ganhar mais: oferece stories, vídeos curtos e um relatório mensal com os resultados.",
+   "falar": "Pra ganhar mais: oferece stories, vídeos curtos e um relatório mensal com os resultados.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "pra ganhar mais",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "stories"
+    },
+    {
+     "t": "chip",
+     "text": "vídeos curtos"
+    },
+    {
+     "t": "chip",
+     "text": "relatório mensal"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro cliente? Escolhe três lojas, mostra um exemplo de antes e depois, e fecha um pacote mensal.",
+   "falar": "Primeiro cliente? Escolhe três lojas, mostra um exemplo de antes e depois, e fecha um pacote mensal.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · escolha 3 lojas"
+    },
+    {
+     "t": "chip",
+     "text": "2 · mostre um exemplo"
+    },
+    {
+     "t": "chip",
+     "text": "3 · feche o pacote",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "É o exemplo: faça um perfil de amostra com antes e depois, antes de pedir o primeiro pagamento.",
+   "falar": "É o exemplo: faça um perfil de amostra com antes e depois, antes de pedir o primeiro pagamento.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 190
+    },
+    {
+     "t": "strike",
+     "text": "perfil de amostra"
+    },
+    {
+     "t": "strike",
+     "text": "antes e depois"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta RENDA que eu te mando o passo a passo completo.",
    "blocks": [
     {
      "t": "icon",
