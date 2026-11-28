@@ -1,0 +1,159 @@
+{
+ "slug": "10-kit-festa",
+ "handle": "@renda272026",
+ "conta": "4×R$ 350",
+ "total": 1400,
+ "legenda_post": "Alugar kit de festa infantil pode render R$ 1.400 por mês 🎈💸\n\n4 festas por mês, R$ 350 cada.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Alugar kit de festa infantil pode render mil e quatrocentos reais por mês.",
+   "falar": "Alugar kit de festa infantil pode render mil e quatrocentos reais por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "KIT FESTA",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "balao",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "para alugar",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.400",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Quatro festas.",
+   "falar": "Faz a conta. Quatro festas.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "4",
+     "label": "festas"
+    },
+    {
+     "t": "icons",
+     "name": "balao",
+     "count": 4,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada festa rende trezentos e cinquenta reais por mês.",
+   "falar": "Cada festa rende trezentos e cinquenta reais por mês.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "balao",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 350",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "aluguel por festa"
+    }
+   ]
+  },
+  {
+   "fala": "Dá mil e quatrocentos reais por mês.",
+   "falar": "Dá mil e quatrocentos reais por mês.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.400",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem loja, sem funcionário. Só o kit e um grupo de WhatsApp.",
+   "falar": "Sem loja, sem funcionário. Só o kit e um grupo de zap.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "balao",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "chat",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "loja"
+    },
+    {
+     "t": "strike",
+     "text": "funcionário"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

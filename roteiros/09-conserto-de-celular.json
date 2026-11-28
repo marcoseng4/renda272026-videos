@@ -1,0 +1,203 @@
+{
+ "slug": "09-conserto-de-celular",
+ "handle": "@renda272026",
+ "conta": "2×R$ 90×22d",
+ "total": 3960,
+ "legenda_post": "Consertar celular pode dar até R$ 3.960 de lucro por mês 🔧💸\n\n2 reparos por dia com R$ 90 de lucro, 22 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Consertar celular pode dar até três mil novecentos e sessenta reais de lucro por mês.",
+   "falar": "Consertar celular pode dar até três mil novecentos e sessenta reais de lucro por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "CONSERTO",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "celular",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "de celular",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 3.960",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Dois reparos por dia.",
+   "falar": "Faz a conta. Dois reparos por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "2",
+     "label": "por dia"
+    },
+    {
+     "t": "icons",
+     "name": "celular",
+     "count": 2,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada reparo por noventa reais de lucro.",
+   "falar": "Cada reparo por noventa reais de lucro.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "celular",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 90",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "de lucro cada"
+    }
+   ]
+  },
+  {
+   "fala": "São cento e oitenta reais por dia.",
+   "falar": "São cento e oitenta reais por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 180",
+     "label": "por dia",
+     "color": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "moeda",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Vezes vinte e dois dias no mês.",
+   "falar": "Vezes vinte e dois dias no mês.",
+   "blocks": [
+    {
+     "t": "stat",
+     "value": "R$ 180",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "22",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Dá três mil novecentos e sessenta reais.",
+   "falar": "Dá três mil novecentos e sessenta reais.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 3.960",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem loja, sem sócio. Só ferramentas e um curso de reparo.",
+   "falar": "Sem loja, sem sócio. Só ferramentas e um curso de reparo.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "casa",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "loja"
+    },
+    {
+     "t": "strike",
+     "text": "sócio"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

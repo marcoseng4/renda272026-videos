@@ -1,0 +1,237 @@
+{
+ "slug": "03-caneca-personalizada",
+ "handle": "@renda272026",
+ "conta": "3×(R$ 35−R$ 15)×20d",
+ "total": 1200,
+ "legenda_post": "Caneca personalizada pode render até R$ 1.200 de lucro por mês ☕💸\n\n3 canecas por dia a R$ 35, custo de R$ 15, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Caneca personalizada pode render até mil e duzentos reais de lucro por mês.",
+   "falar": "Caneca personalizada pode render até mil e duzentos reais de lucro por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "CANECA",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "caneca",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "personalizada",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.200",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Três canecas por dia.",
+   "falar": "Faz a conta. Três canecas por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "3",
+     "label": "por dia"
+    },
+    {
+     "t": "icons",
+     "name": "caneca",
+     "count": 3,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada uma vendida a trinta e cinco reais.",
+   "falar": "Cada uma vendida a trinta e cinco reais.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "caneca",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 35",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "preço de venda"
+    }
+   ]
+  },
+  {
+   "fala": "O custo de cada uma? Uns quinze reais.",
+   "falar": "O custo de cada uma? Uns quinze reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "custo",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "caneca",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 15",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "caneca e impressão"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram vinte reais de lucro por caneca.",
+   "falar": "Sobram vinte reais de lucro por caneca.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 20",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "por caneca"
+    },
+    {
+     "t": "icon",
+     "name": "moeda",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Três por dia, vinte dias no mês.",
+   "falar": "Três por dia, vinte dias no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 60",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "20",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 200
+    }
+   ]
+  },
+  {
+   "fala": "Dá mil e duzentos reais.",
+   "falar": "Dá mil e duzentos reais.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.200",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem estoque parado, sem sócio. Só fazer sob encomenda.",
+   "falar": "Sem estoque parado, sem sócio. Só fazer sob encomenda.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "caneca",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "estoque"
+    },
+    {
+     "t": "strike",
+     "text": "sócio"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

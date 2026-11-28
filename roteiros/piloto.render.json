@@ -1,0 +1,234 @@
+{
+ "audio": "piloto.wav",
+ "handle": "@renda272026",
+ "scenes": [
+  {
+   "fala": "Vender marmita pros vizinhos pode render mais de dois mil reais por mês.",
+   "dur": 4.63,
+   "blocks": [
+    {
+     "t": "big",
+     "text": "MARMITA",
+     "size": 170
+    },
+    {
+     "t": "icon",
+     "name": "marmita",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "para os vizinhos",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 2.000",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Dez marmitas por dia.",
+   "dur": 2.53,
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "10",
+     "label": "por dia"
+    },
+    {
+     "t": "icons",
+     "name": "marmita",
+     "count": 10,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada uma vendida a dezoito reais.",
+   "dur": 2.57,
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "marmita",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 18",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "preço de venda"
+    }
+   ]
+  },
+  {
+   "fala": "O custo de cada uma? Uns oito reais.",
+   "dur": 2.63,
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "custo",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "marmita",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 8",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "ingredientes e embalagem"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram dez reais de lucro por marmita.",
+   "dur": 2.65,
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 10",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "por marmita"
+    },
+    {
+     "t": "icon",
+     "name": "moeda",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Dez por dia, vinte e dois dias no mês.",
+   "dur": 2.73,
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 100",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "22",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 200
+    }
+   ]
+  },
+  {
+   "fala": "Dá dois mil e duzentos reais.",
+   "dur": 2.33,
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 2.200",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem ponto, sem sócio. Só uma cozinha e um grupo de WhatsApp.",
+   "dur": 3.65,
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "casa",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "chat",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "ponto"
+    },
+    {
+     "t": "strike",
+     "text": "sócio"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "dur": 2.79,
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

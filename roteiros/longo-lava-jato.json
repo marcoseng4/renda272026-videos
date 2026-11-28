@@ -1,0 +1,536 @@
+{
+ "slug": "longo-lava-jato",
+ "handle": "@renda272026",
+ "legenda_post": "Lavar carro na casa do cliente: a conta completa 🚗💸\n\nFaturamento de R$ 4.000 por mês, lucro de R$ 2.800 depois dos custos, e o erro que quase todo mundo comete no começo.\n\n💬 Comente RENDA que eu te mando o passo a passo completo!\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n#rendaextra #lavajato #empreendedorismo #negociodebairro",
+ "scenes": [
+  {
+   "fala": "Quatro mil reais por mês lavando carro, e sem alugar ponto nenhum.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "R$ 4.000",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "por mês lavando carro",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "carro",
+     "size": 260
+    },
+    {
+     "t": "strike",
+     "text": "ponto alugado"
+    }
+   ]
+  },
+  {
+   "fala": "Fica até o fim, porque o último passo é o que mais gente erra.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "fica até o fim",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "O ERRO",
+     "color": "orange",
+     "size": 190
+    },
+    {
+     "t": "chip",
+     "text": "que quase todo mundo comete"
+    }
+   ]
+  },
+  {
+   "fala": "Primeiro, a ideia. Em vez de esperar o cliente chegar, você vai até ele.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "a ideia",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "pessoa",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "carro",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "casa",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "chip",
+     "text": "você vai até o cliente"
+    }
+   ]
+  },
+  {
+   "fala": "Condomínio, prédio comercial, vizinho sem tempo. Todo mundo tem um carro sujo.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "onde achar cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "CONDOMÍNIO",
+     "size": 110
+    },
+    {
+     "t": "big",
+     "text": "PRÉDIO COMERCIAL",
+     "size": 90
+    },
+    {
+     "t": "big",
+     "text": "VIZINHO SEM TEMPO",
+     "size": 90
+    }
+   ]
+  },
+  {
+   "fala": "Agora, o que precisa pra começar? Balde, pano, shampoo automotivo e uma mangueira.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o que precisa",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "balde"
+    },
+    {
+     "t": "chip",
+     "text": "pano de microfibra"
+    },
+    {
+     "t": "chip",
+     "text": "shampoo automotivo"
+    },
+    {
+     "t": "chip",
+     "text": "mangueira"
+    }
+   ]
+  },
+  {
+   "fala": "Isso dá uns trezentos reais, e muita gente já tem metade em casa.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "para começar",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "R$ 300",
+     "color": "orange",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "investimento inicial"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Quatro carros por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "4",
+     "label": "carros por dia"
+    },
+    {
+     "t": "icons",
+     "name": "carro",
+     "count": 4,
+     "perRow": 4,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "fala": "Cada lavagem simples por cinquenta reais.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "carro",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 50",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "lavagem simples"
+    }
+   ]
+  },
+  {
+   "fala": "São duzentos reais por dia, vezes vinte dias no mês.",
+   "blocks": [
+    {
+     "t": "stat",
+     "value": "R$ 200",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "20",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 200
+    }
+   ]
+  },
+  {
+   "fala": "Dá quatro mil reais.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 4.000",
+     "color": "mint",
+     "size": 230
+    },
+    {
+     "t": "chip",
+     "text": "faturados por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Mas calma: esse número não é lucro. Tem custo, e eu vou te mostrar.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "calma",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "NÃO É LUCRO",
+     "color": "orange",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 200
+    }
+   ]
+  },
+  {
+   "fala": "Produto, água e transporte comem uns quinze reais por carro.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "custo",
+     "v": "orange"
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 15",
+     "label": "por carro",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "produto, água e transporte"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram trinta e cinco reais por carro, e dá dois mil e oitocentos de lucro no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 35",
+     "label": "por carro",
+     "color": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 2.800",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Dá pra ganhar mais com extras: cera, limpeza de bancos e higienização interna.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "renda extra no serviço",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "cera"
+    },
+    {
+     "t": "chip",
+     "text": "limpeza de bancos"
+    },
+    {
+     "t": "chip",
+     "text": "higienização interna"
+    }
+   ]
+  },
+  {
+   "fala": "Se dois carros por dia pedirem cera, por trinta reais a mais, são mais mil e duzentos por mês.",
+   "blocks": [
+    {
+     "t": "stat",
+     "value": "2",
+     "label": "carros por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 30",
+     "label": "de cera",
+     "color": "mint"
+    },
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.200",
+     "color": "mint",
+     "size": 180
+    },
+    {
+     "t": "chip",
+     "text": "por mês (20 dias)",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "E atenção: em dia de chuva você não lava. Por isso a conta usa vinte dias, e não trinta.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "atenção",
+     "v": "orange"
+    },
+    {
+     "t": "big",
+     "text": "20 DIAS",
+     "size": 170
+    },
+    {
+     "t": "strike",
+     "text": "30 dias"
+    },
+    {
+     "t": "chip",
+     "text": "chuva também conta"
+    }
+   ]
+  },
+  {
+   "fala": "Como achar o primeiro cliente? Oferece a primeira lavagem com desconto e pede indicação.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "primeiro cliente",
+     "v": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "1 · oferece com desconto"
+    },
+    {
+     "t": "chip",
+     "text": "2 · entrega bem feito"
+    },
+    {
+     "t": "chip",
+     "text": "3 · pede indicação",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Divulga no grupo do condomínio, no WhatsApp e no Instagram, com foto de antes e depois.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "divulgação",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "chat",
+       "size": 170
+      },
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 170
+      }
+     ]
+    },
+    {
+     "t": "chip",
+     "text": "foto de antes e depois",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Agora o erro: cobrar barato demais só pra ganhar cliente.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o erro",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "x",
+     "size": 200
+    },
+    {
+     "t": "strike",
+     "text": "R$ 20 por lavagem"
+    },
+    {
+     "t": "chip",
+     "text": "não paga nem o custo"
+    }
+   ]
+  },
+  {
+   "fala": "Cobra o preço justo, entrega bem feito, e o cliente volta toda semana.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "o certo",
+     "v": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "check",
+     "size": 200
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "cliente fixo toda semana",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Cliente fixo é o que transforma bico em renda de verdade.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "resumo",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "BICO",
+     "color": "gray",
+     "size": 150
+    },
+    {
+     "t": "big",
+     "text": "↓",
+     "size": 120
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 190
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo completo.",
+   "falar": "Comenta renda que eu te mando o passo a passo completo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

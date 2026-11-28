@@ -1,0 +1,159 @@
+{
+ "slug": "07-instagram-para-comercio",
+ "handle": "@renda272026",
+ "conta": "3×R$ 400",
+ "total": 1200,
+ "legenda_post": "Cuidar do Instagram de comércio local pode render R$ 1.200 por mês 📱💸\n\n3 clientes pagando R$ 400 por mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Cuidar do Instagram de comércio local pode render mil e duzentos reais por mês.",
+   "falar": "Cuidar do Instagram de comércio local pode render mil e duzentos reais por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "INSTAGRAM",
+     "size": 130
+    },
+    {
+     "t": "icon",
+     "name": "celular",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "para comércio local",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.200",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Três clientes.",
+   "falar": "Faz a conta. Três clientes.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "3",
+     "label": "clientes"
+    },
+    {
+     "t": "icons",
+     "name": "casa",
+     "count": 3,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada cliente paga quatrocentos reais por mês.",
+   "falar": "Cada cliente paga quatrocentos reais por mês.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "casa",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 400",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "mensalidade por cliente"
+    }
+   ]
+  },
+  {
+   "fala": "Dá mil e duzentos reais por mês.",
+   "falar": "Dá mil e duzentos reais por mês.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.200",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem escritório, sem funcionário. Só o celular e criatividade.",
+   "falar": "Sem escritório, sem funcionário. Só o celular e criatividade.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "chat",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "escritório"
+    },
+    {
+     "t": "strike",
+     "text": "funcionário"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

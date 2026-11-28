@@ -1,0 +1,8 @@
+node_modules/
+saida/
+public/*.wav
+roteiros/*.render.json
+.DS_Store
+*.log
+!roteiros/piloto.render.json
+__pycache__/

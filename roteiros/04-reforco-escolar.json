@@ -1,0 +1,159 @@
+{
+ "slug": "04-reforco-escolar",
+ "handle": "@renda272026",
+ "conta": "8×R$ 180",
+ "total": 1440,
+ "legenda_post": "Dar reforço escolar em casa pode render R$ 1.440 por mês 📚💸\n\n8 alunos pagando R$ 180 de mensalidade.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Dar reforço escolar em casa pode render mil quatrocentos e quarenta reais por mês.",
+   "falar": "Dar reforço escolar em casa pode render mil quatrocentos e quarenta reais por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "REFORÇO",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "livro",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "escolar em casa",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 1.440",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Oito alunos.",
+   "falar": "Faz a conta. Oito alunos.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "8",
+     "label": "alunos"
+    },
+    {
+     "t": "icons",
+     "name": "pessoa",
+     "count": 8,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada aluno paga cento e oitenta reais por mês.",
+   "falar": "Cada aluno paga cento e oitenta reais por mês.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "pessoa",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 180",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "mensalidade por aluno"
+    }
+   ]
+  },
+  {
+   "fala": "Dá mil quatrocentos e quarenta reais por mês.",
+   "falar": "Dá mil quatrocentos e quarenta reais por mês.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 1.440",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem escola, sem sócio. Só uma mesa e o que você já sabe.",
+   "falar": "Sem escola, sem sócio. Só uma mesa e o que você já sabe.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "livro",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "pessoa",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "escola"
+    },
+    {
+     "t": "strike",
+     "text": "sócio"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

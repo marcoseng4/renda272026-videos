@@ -1,0 +1,203 @@
+{
+ "slug": "02-lava-jato-domicilio",
+ "handle": "@renda272026",
+ "conta": "4×R$ 50×20d",
+ "total": 4000,
+ "legenda_post": "Lavar carro na casa do cliente pode faturar até R$ 4.000 por mês 🚗💸\n\n4 carros por dia a R$ 50, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Lavar carro na casa do cliente pode faturar até quatro mil reais por mês.",
+   "falar": "Lavar carro na casa do cliente pode faturar até quatro mil reais por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "LAVA-JATO",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "carro",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "na casa do cliente",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 4.000",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "faturados por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Quatro carros por dia.",
+   "falar": "Faz a conta. Quatro carros por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "4",
+     "label": "por dia"
+    },
+    {
+     "t": "icons",
+     "name": "carro",
+     "count": 4,
+     "perRow": 5,
+     "size": 120
+    }
+   ]
+  },
+  {
+   "fala": "Cada lavagem por cinquenta reais.",
+   "falar": "Cada lavagem por cinquenta reais.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "carro",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 50",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "preço do serviço"
+    }
+   ]
+  },
+  {
+   "fala": "São duzentos reais por dia.",
+   "falar": "São duzentos reais por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 200",
+     "label": "por dia",
+     "color": "mint"
+    },
+    {
+     "t": "icon",
+     "name": "moeda",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Vezes vinte dias no mês.",
+   "falar": "Vezes vinte dias no mês.",
+   "blocks": [
+    {
+     "t": "stat",
+     "value": "R$ 200",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "20",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Dá quatro mil reais.",
+   "falar": "Dá quatro mil reais.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 4.000",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "faturados por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem ponto, sem aluguel. Só balde, pano e o celular.",
+   "falar": "Sem ponto, sem aluguel. Só balde, pano e o celular.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "carro",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "ponto"
+    },
+    {
+     "t": "strike",
+     "text": "aluguel"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}

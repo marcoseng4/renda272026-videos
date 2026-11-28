@@ -1,0 +1,235 @@
+{
+ "slug": "01-brigadeiro-gourmet",
+ "handle": "@renda272026",
+ "conta": "50×(R$ 5−R$ 2)×20d",
+ "total": 3000,
+ "legenda_post": "Brigadeiro gourmet pode render até R$ 3.000 de lucro por mês 🍫💸\n\n50 doces por dia, R$ 5 cada, R$ 2 de custo, 20 dias no mês.\n\n💡 Valores ilustrativos: o resultado depende da sua região e do seu esforço.\n\n💬 Comente RENDA que eu te mando o passo a passo!\n\n#rendaextra #empreendedorismo #negociodebairro #ganhardinheiro",
+ "scenes": [
+  {
+   "fala": "Brigadeiro gourmet pode render até três mil reais de lucro por mês.",
+   "falar": "Brigadeiro gourmet pode render até três mil reais de lucro por mês.",
+   "blocks": [
+    {
+     "t": "big",
+     "text": "BRIGADEIRO",
+     "size": 150
+    },
+    {
+     "t": "icon",
+     "name": "doce",
+     "size": 260
+    },
+    {
+     "t": "chip",
+     "text": "vendendo doces",
+     "v": "mint"
+    },
+    {
+     "t": "big",
+     "text": "+ R$ 3.000",
+     "color": "mint",
+     "size": 150
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês"
+    }
+   ]
+  },
+  {
+   "fala": "Faz a conta. Cinquenta doces por dia.",
+   "falar": "Faz a conta. Cinquenta doces por dia.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "50",
+     "label": "por dia"
+    },
+    {
+     "t": "icon",
+     "name": "doce",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Cada um vendido a cinco reais.",
+   "falar": "Cada um vendido a cinco reais.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "doce",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "R$ 5",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "preço de venda"
+    }
+   ]
+  },
+  {
+   "fala": "O custo de cada um? Uns dois reais.",
+   "falar": "O custo de cada um? Uns dois reais.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "custo",
+     "v": "orange"
+    },
+    {
+     "t": "icon",
+     "name": "doce",
+     "size": 200
+    },
+    {
+     "t": "stat",
+     "op": "−",
+     "value": "R$ 2",
+     "color": "orange"
+    },
+    {
+     "t": "chip",
+     "text": "ingredientes e embalagem"
+    }
+   ]
+  },
+  {
+   "fala": "Sobram três reais de lucro por doce.",
+   "falar": "Sobram três reais de lucro por doce.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "lucro",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 3",
+     "color": "mint"
+    },
+    {
+     "t": "chip",
+     "text": "por doce"
+    },
+    {
+     "t": "icon",
+     "name": "moeda",
+     "size": 220
+    }
+   ]
+  },
+  {
+   "fala": "Cinquenta por dia, vinte dias no mês.",
+   "falar": "Cinquenta por dia, vinte dias no mês.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "faz a conta",
+     "v": "mint"
+    },
+    {
+     "t": "stat",
+     "value": "R$ 150",
+     "label": "por dia"
+    },
+    {
+     "t": "stat",
+     "op": "×",
+     "value": "20",
+     "label": "dias no mês"
+    },
+    {
+     "t": "icon",
+     "name": "calendario",
+     "size": 200
+    }
+   ]
+  },
+  {
+   "fala": "Dá três mil reais.",
+   "falar": "Dá três mil reais.",
+   "blocks": [
+    {
+     "t": "line"
+    },
+    {
+     "t": "big",
+     "text": "R$ 3.000",
+     "color": "mint",
+     "size": 220
+    },
+    {
+     "t": "chip",
+     "text": "de lucro por mês",
+     "v": "mint"
+    }
+   ]
+  },
+  {
+   "fala": "Sem loja, sem sócio. Só a sua cozinha e o celular.",
+   "falar": "Sem loja, sem sócio. Só a sua cozinha e o celular.",
+   "blocks": [
+    {
+     "t": "chip",
+     "text": "só uma coisa",
+     "v": "mint"
+    },
+    {
+     "t": "row",
+     "items": [
+      {
+       "t": "icon",
+       "name": "casa",
+       "size": 200
+      },
+      {
+       "t": "icon",
+       "name": "celular",
+       "size": 200
+      }
+     ]
+    },
+    {
+     "t": "strike",
+     "text": "loja"
+    },
+    {
+     "t": "strike",
+     "text": "sócio"
+    }
+   ]
+  },
+  {
+   "fala": "Comenta RENDA que eu te mando o passo a passo.",
+   "falar": "Comenta renda que eu te mando o passo a passo.",
+   "blocks": [
+    {
+     "t": "icon",
+     "name": "chat",
+     "size": 240
+    },
+    {
+     "t": "big",
+     "text": "RENDA",
+     "color": "mint",
+     "size": 200
+    },
+    {
+     "t": "chip",
+     "text": "comente e receba o guia"
+    }
+   ]
+  }
+ ]
+}
