@@ -43,7 +43,6 @@ function validarConfig_(c) {
   if (falta.length) throw new Error('Faltam as propriedades do script ACCESS_TOKEN e/ou IG_USER_ID: ' + falta.join(', '));
 }
 
-function zLigarModoReal() { PROP.setProperty('MODO', 'REAL'); log_('INFO', 'MODO REAL ativado: publicações e respostas serão enviadas.'); }
 function ativarModoTeste() { PROP.setProperty('MODO', 'TESTE'); log_('INFO', 'MODO TESTE ativado: nada será enviado.'); }
 
 // ---------------------------------------------------------------- planilha
@@ -403,3 +402,7 @@ function removerGatilhos() {
   ScriptApp.getProjectTriggers().forEach((t) => ScriptApp.deleteTrigger(t));
   log_('INFO', 'Gatilhos removidos.');
 }
+
+// ---------------------------------------------------------------- CUIDADO: liga o envio de verdade
+// Fica por último de propósito, para não ser a função selecionada por padrão no editor.
+function zLigarModoReal() { PROP.setProperty('MODO', 'REAL'); log_('INFO', 'MODO REAL ativado: publicações e respostas serão enviadas.'); }
