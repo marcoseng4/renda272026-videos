@@ -7,3 +7,4 @@ roteiros/*.render.json
 !roteiros/piloto.render.json
 __pycache__/
 amostras_voz/
+backup_luciana/
