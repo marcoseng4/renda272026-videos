@@ -6,7 +6,7 @@ roteiros/*.json ──► voz (Voicebox) ──► trilha ──► render (Remo
 agenda.json (data, legenda, resposta, passo a passo) ◄── gerar_agenda.py ─┘
         │  (GitHub: URLs públicas dos vídeos e da agenda)
         ▼
-Google Apps Script (apps-script/Code.gs) ──► Instagram Graph API
+Google Apps Script + Planilha (apps-script/Code.gs) ──► Instagram Graph API
    publica Reels agendados · responde comentários · responde mensagens
 ```
 
@@ -23,24 +23,19 @@ python3 ferramentas/gerar_agenda.py --inicio 2026-11-30 --hora 12:00          # 
 - Depois: `git add -A && git commit && git push`. O Apps Script lê `agenda.json` e os vídeos do GitHub Pages.
 
 ## Configurar o Apps Script (uma vez)
-1. Em script.google.com, crie um projeto. Cole o conteúdo de `apps-script/Code.gs`. Em Configurações do projeto, marque "Mostrar arquivo de manifesto" e cole `apps-script/appsscript.json`.
-2. Em **Configurações do projeto > Propriedades do script**, adicione (você mesmo digita; **nunca** coloque isto no código ou no Git):
+1. Em script.google.com, crie um projeto, cole `apps-script/Code.gs` e, em Configurações do projeto, mostre o manifesto e cole `apps-script/appsscript.json`.
+2. Em **Propriedades do script** adicione só os segredos (você digita; **nunca** no código ou no Git):
+   `ACCESS_TOKEN` (token do app no Meta) e `IG_USER_ID` (ID numérico da conta `renda272026`).
+   Opcionais: `GRAPH_HOST` (`graph.facebook.com` padrão; `graph.instagram.com` se o token for do tipo Instagram), `GRAPH_VERSION`, `MODO`.
+   As URLs do GitHub Pages já são o padrão no código.
+3. Rode **`prepararPlanilha`** (autorize o Google quando pedir). Ela cria a planilha "Automação renda272026" e importa a agenda.
+4. Rode, nesta ordem, e leia a aba **Log**: `testarConexao` → `testarAgenda` → `testarFluxoCompleto` (nada é enviado em modo TESTE).
+5. Para valer: `instalarGatilhos` e depois `ativarModoReal`. Para parar: `ativarModoTeste` / `removerGatilhos`.
 
-| Propriedade | Valor |
-|---|---|
-| `ACCESS_TOKEN` | token de acesso do app (usuário do sistema), gerado no painel do Meta |
-| `IG_USER_ID` | ID numérico da conta Instagram profissional `renda272026` |
-| `AGENDA_URL` | `https://marcoseng4.github.io/renda272026-videos/agenda.json` |
-| `VIDEO_BASE_URL` | `https://marcoseng4.github.io/renda272026-videos/` (termina com `/`) |
-| `MODO` | `TESTE` (padrão) ou `REAL` |
-| `GRAPH_VERSION` | opcional, padrão `v23.0` |
-| `MAX_RESPOSTAS_POR_EXECUCAO` | opcional, padrão `10` |
-
-3. Rode, nesta ordem, e veja a planilha criada automaticamente ("Automação renda272026"), aba **Log**:
-   - `testarConexao` (lê a conta, não altera nada),
-   - `testarAgenda` (confere a agenda e se cada vídeo abre pela URL),
-   - `testarFluxoCompleto` (simula publicar, responder um comentário e uma DM; **não envia nada**).
-4. Quando tudo estiver certo: `instalarGatilhos` e depois `ativarModoReal`. Para parar: `ativarModoTeste` ou `removerGatilhos`.
+### Tudo na planilha
+- **Agenda:** uma linha por vídeo (data/hora, legenda, palavras-chave, respostas públicas separadas por `|`, passo a passo do direct). Mudou a data? Edite a célula e deixe o status em `aguardando`. Status: `publicado`, `erro`, `pausado`.
+- **Mensagens:** `gatilhos_dm` (quem escreve "eu quero", "quero", "passo a passo"... no direct recebe o passo a passo do último vídeo), `dm_padrao` e `resposta_publica_padrao`.
+- Comentário com uma palavra-chave (ex.: "Eu quero!!") → resposta pública + passo a passo no direct. Só palavras inteiras: "querido" não dispara.
 
 ## Regras da Meta que o script respeita
 - Resposta privada (DM) a um comentário: 1 por comentário, em até 7 dias.
